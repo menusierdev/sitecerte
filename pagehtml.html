@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Estudos ENEM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+
+    <div class="container">
+
+        <h1>📘 Estudos para o ENEM</h1>
+        <p class="subtitulo">Foco hoje, aprovação amanhã 🚀</p>
+
+        <!-- 📊 PROGRESSO -->
+        <div class="progresso-box">
+            <h3>📊 Seu progresso geral</h3>
+            <div class="barra-container">
+                <div id="barra-progresso"></div>
+            </div>
+            <p id="porcentagem">0% concluído</p>
+        </div>
+
+        <!-- 📚 MENU -->
+        <div class="menu">
+            <a href="matematica.html">
+                <button class="card">📐 SE FODE PROFESSOR</button>
+            </a>
+
+            <a href="portugues.html">
+                <button class="card">📖 Português</button>
+            </a>
+
+            <a href="biologia.html">
+                <button class="card">🧬 Biologia</button>
+            </a>
+        </div>
+
+        <!-- 💡 FRASE -->
+        <div class="motivacao">
+            <p id="frase"></p>
+        </div>
+
+        <!-- 👨‍💻 SOBRE -->
+        <div class="extras">
+            <a href="sobre.html">
+                <button class="sobre">👨‍💻 Sobre o criador</button>
+            </a>
+        </div>
+
+    </div>
+
+    <!-- 👤 LOGIN / CADASTRO -->
+    <div class="auth-box">
+
+        <h2>👤 Área do Estudante</h2>
+
+        <!-- CADASTRO -->
+        <div class="cadastro">
+            <h3>Criar conta</h3>
+            <input type="text" id="cad-nome" placeholder="Nome">
+            <input type="email" id="cad-email" placeholder="Email">
+            <input type="password" id="cad-senha" placeholder="Senha">
+            <button onclick="cadastrar()">Cadastrar</button>
+        </div>
+
+        <!-- LOGIN -->
+        <div class="login">
+            <h3>Já tem conta?</h3>
+            <input type="email" id="log-email" placeholder="Email">
+            <input type="password" id="log-senha" placeholder="Senha">
+            <button onclick="login()">Entrar</button>
+        </div>
+
+        <p id="mensagem-user"></p>
+
+    
+
+    <!-- SEU JS -->
+    <script type="module" src="pagejs.js"></script>
+
+</body>
+</html>
